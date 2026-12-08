@@ -176,7 +176,7 @@ LangGraph Orchestrator–Workers 다중 에이전트로 배터리 AI 스타트�
 ### 🌳 광진구 빅데이터 분석 공모전
 <sub>2025.03 ~ 04 · 3인 팀</sub>
 
-어린이 공원 불균형 해소를 위해 22종 공공·SNS 데이터로<br/>행정동별 최적 입지를 도출하고 정책을 제안
+어린이 공원 불균형 해소를 위해 22종 공공·SNS 데이터로 행정동별 최적 입지를 도출하고 정책을 제안
 
 <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D-DA70D6?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/PCA-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/AHP-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/TOPSIS-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Hard_Voting-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Tableau-F1E6FF?style=flat-square"/>
@@ -187,7 +187,7 @@ LangGraph Orchestrator–Workers 다중 에이전트로 배터리 AI 스타트�
 ### 🥐 CJ Future Marketer League
 <sub>2025.03 ~ 05 · CJ제일제당</sub>
 
-비비고 붕어빵을 독일 현지형 하이브리드 디저트로<br/>대형화하는 시장·유통·마케팅 전략 기획
+비비고 붕어빵을 독일 현지형 하이브리드 디저트로 대형화하는 시장·유통·마케팅 전략 기획
 
 <img src="https://img.shields.io/badge/%F0%9F%8F%85_%EB%B3%B8%EC%84%A0_%EC%A7%84%EC%B6%9C-F5B700?style=for-the-badge"/> <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%8B%9C%EC%9E%A5%EC%A1%B0%EC%82%AC-DA70D6?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%A0%84%EB%9E%B5_%EA%B8%B0%ED%9A%8D-F1E6FF?style=flat-square"/>
@@ -200,7 +200,7 @@ LangGraph Orchestrator–Workers 다중 에이전트로 배터리 AI 스타트�
 ### 🏪 AIVLE School 빅프로젝트
 <sub>2025.01 ~ 02 · 8인 팀</sub>
 
-트렌드 파워 지수(TPI)로 상품 트렌드를 수치화하고<br/>편의점 지역 맞춤 발주·상품 추천 솔루션 제안
+트렌드 파워 지수(TPI)로 상품 트렌드를 수치화하고 편의점 지역 맞춤 발주·상품 추천 솔루션 제안
 
 <img src="https://img.shields.io/badge/%EB%AA%A8%EB%8D%B8%EB%A7%81-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%9B%B9_%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-DA70D6?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/Isolation_Forest-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Python-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Figma-F1E6FF?style=flat-square"/>
@@ -211,7 +211,7 @@ LangGraph Orchestrator–Workers 다중 에이전트로 배터리 AI 스타트�
 ### 🍱 상상유니브 소소디 시즌3
 <sub>2023.06 ~ 09 · 4인 팀</sub>
 
-전통시장 반찬가게 브랜딩·디지털 마케팅으로<br/>2주간 당근마켓 노출 <b>5,830회</b> · 단골 <b>52명</b> 확보
+전통시장 반찬가게 브랜딩·디지털 마케팅으로 2주간 당근마켓 노출 <b>5,830회</b> · 단골 <b>52명</b> 확보
 
 <img src="https://img.shields.io/badge/%F0%9F%8F%85_%EC%88%98%EC%83%81-F5B700?style=for-the-badge"/> <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%ED%98%84%EC%9E%A5_%EB%A6%AC%EC%84%9C%EC%B9%98-DA70D6?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/%EB%B8%8C%EB%9E%9C%EB%94%A9-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%B0%B4%EB%93%9C-F1E6FF?style=flat-square"/>
