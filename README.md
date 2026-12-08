@@ -169,12 +169,56 @@ LangGraph Orchestrator–Workers 다중 에이전트로 배터리 AI 스타트�
 
 ### 📈 Data & Strategy
 
-| | 프로젝트 | 내용 | 역할 · 성과 | 기간 |
-|:-:|---|---|---|:-:|
-| 🌳 | **광진구 빅데이터 분석 공모전** | 어린이 공원 최적 입지 분석<br/><sub>PCA · AHP · Entropy · TOPSIS · Hard Voting</sub> | 팀장 · 데이터 분석 | 2025.03 ~ 04 |
-| 🥐 | **CJ Future Marketer League** | 비비고 붕어빵 독일 시장 대형화 전략 | 팀장 · 🏅 **본선 진출** | 2025.03 ~ 05 |
-| 🏪 | **AIVLE School 빅프로젝트** | 트렌드 파워 지수(TPI)로 편의점 지역 맞춤 발주<br/><sub>Isolation Forest · Figma 프로토타입</sub> | 모델링 · 웹 프로토타입 | 2025.01 ~ 02 |
-| 🍱 | **상상유니브 소소디 시즌3** | 전통시장 반찬가게 브랜딩 · 디지털 마케팅<br/><sub>2주간 당근마켓 노출 5,830회 · 단골 52명</sub> | 팀장 · 🏅 **수상** | 2023.06 ~ 09 |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌳 광진구 빅데이터 분석 공모전
+<sub>2025.03 ~ 04 · 3인 팀</sub>
+
+어린이 공원 불균형 해소를 위해 22종 공공·SNS 데이터로<br/>행정동별 최적 입지를 도출하고 정책을 제안
+
+<img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D-DA70D6?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/PCA-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/AHP-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/TOPSIS-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Hard_Voting-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Tableau-F1E6FF?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🥐 CJ Future Marketer League
+<sub>2025.03 ~ 05 · CJ제일제당</sub>
+
+비비고 붕어빵을 독일 현지형 하이브리드 디저트로<br/>대형화하는 시장·유통·마케팅 전략 기획
+
+<img src="https://img.shields.io/badge/%F0%9F%8F%85_%EB%B3%B8%EC%84%A0_%EC%A7%84%EC%B6%9C-F5B700?style=for-the-badge"/> <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%8B%9C%EC%9E%A5%EC%A1%B0%EC%82%AC-DA70D6?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%A0%84%EB%9E%B5_%EA%B8%B0%ED%9A%8D-F1E6FF?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏪 AIVLE School 빅프로젝트
+<sub>2025.01 ~ 02 · 8인 팀</sub>
+
+트렌드 파워 지수(TPI)로 상품 트렌드를 수치화하고<br/>편의점 지역 맞춤 발주·상품 추천 솔루션 제안
+
+<img src="https://img.shields.io/badge/%EB%AA%A8%EB%8D%B8%EB%A7%81-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%9B%B9_%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-DA70D6?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/Isolation_Forest-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Python-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/Figma-F1E6FF?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🍱 상상유니브 소소디 시즌3
+<sub>2023.06 ~ 09 · 4인 팀</sub>
+
+전통시장 반찬가게 브랜딩·디지털 마케팅으로<br/>2주간 당근마켓 노출 <b>5,830회</b> · 단골 <b>52명</b> 확보
+
+<img src="https://img.shields.io/badge/%F0%9F%8F%85_%EC%88%98%EC%83%81-F5B700?style=for-the-badge"/> <img src="https://img.shields.io/badge/%ED%8C%80%EC%9E%A5-DA70D6?style=flat-square"/> <img src="https://img.shields.io/badge/%ED%98%84%EC%9E%A5_%EB%A6%AC%EC%84%9C%EC%B9%98-DA70D6?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/%EB%B8%8C%EB%9E%9C%EB%94%A9-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93-F1E6FF?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%B0%B4%EB%93%9C-F1E6FF?style=flat-square"/>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -184,23 +228,27 @@ LangGraph Orchestrator–Workers 다중 에이전트로 배터리 AI 스타트�
 <tr>
 <td width="50%" valign="top">
 
-**🏆 Awards**
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%8F%86_AWARDS-F5B700?style=for-the-badge"/></p>
 
-- `2025` SSAFY 1학기 관통 프로젝트 우수상
-- `2025` KT AIVLE School DX트랙 Excellence
-- `2025` CJ Future Marketer League 본선 진출
-- `2023` 상상유니브 소소디 시즌3 수상
+<table>
+<tr><td align="center"><img src="https://img.shields.io/badge/2025-F5B700?style=for-the-badge"/></td><td>🥇 <b>SSAFY 1학기 관통 프로젝트 우수상</b><br/><sub>삼성 청년 SW·AI 아카데미</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2025-F5B700?style=for-the-badge"/></td><td>🥇 <b>KT AIVLE School DX트랙 Excellence</b><br/><sub>KT</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2025-F5B700?style=for-the-badge"/></td><td>🥇 <b>CJ Future Marketer League 본선 진출</b><br/><sub>CJ제일제당</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2023-F5B700?style=for-the-badge"/></td><td>🥇 <b>상상유니브 소소디 시즌3 수상</b><br/><sub>KT&G 상상유니브</sub></td></tr>
+</table>
 
 </td>
 <td width="50%" valign="top">
 
-**🌱 Activities**
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%8C%B1_ACTIVITIES-7B68EE?style=for-the-badge"/></p>
 
-- `2024` 메타코드M 대학생 서포터즈
-- `2022` 통계청 통계교육 재능기부단
-- `2022` KB Laschool 고교생 멘토링
-- `2022` 포아송 동아리 회장
-- `2022` 기업가정신 사업단 · YU 창업 경진대회
+<table>
+<tr><td align="center"><img src="https://img.shields.io/badge/2024-7B68EE?style=for-the-badge"/></td><td>✨ <b>메타코드M 대학생 서포터즈</b><br/><sub>빅데이터 콘텐츠 제작</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2022-7B68EE?style=for-the-badge"/></td><td>✨ <b>통계교육 재능기부단</b><br/><sub>통계청 · 학교 방문 수업 기획</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2022-7B68EE?style=for-the-badge"/></td><td>✨ <b>KB Laschool</b><br/><sub>고등학생 수업 멘토링</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2022-7B68EE?style=for-the-badge"/></td><td>✨ <b>포아송 동아리 회장</b><br/><sub>학과 동아리 운영</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/2022-7B68EE?style=for-the-badge"/></td><td>✨ <b>기업가정신 사업단 · YU 창업 경진대회</b><br/><sub>창업 아이템 기획 · 발표</sub></td></tr>
+</table>
 
 </td>
 </tr>
